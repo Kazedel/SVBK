@@ -2,38 +2,38 @@
    "markers": [
       {
          "pin": "carrier",
-         "text": "[SVBK] The Crucible (W9M-7HW)\nSysteme : Arexe\nPropriétaire : H4ZZ4RD_UK",
-         "x": 69.38,
-         "y": 38.91,
-         "z": 78.06
+         "text": "[SVBK] The Crucible (W9M-7HW)\nSystème : Arexe\nSysteme : Arexe\nPropriétaire : H4ZZ4RD_UK\nMAJ : 2026-12-18 18:17",
+         "x": 69.375,
+         "y": 38.90625,
+         "z": 78.0625
       },
       {
          "pin": "carrier",
-         "text": "[SVBK] Ye olde trip (JNB-T4V)\nSysteme : Arexe\nPropriétaire : Silver Taffer",
-         "x": 69.38,
-         "y": 38.91,
-         "z": 78.06
+         "text": "[SVBK] Ye olde trip (JNB-T4V)\nSystème : Arexe\nSysteme : Arexe\nPropriétaire : Silver Taffer\nMAJ : 2026-12-21 17:16",
+         "x": 69.375,
+         "y": 38.90625,
+         "z": 78.0625
       },
       {
          "pin": "carrier",
-         "text": "[SVBK] Ember Pearl (BFZ-96L)\nSysteme : Arque\nPropriétaire : Baahcuz",
+         "text": "[SVBK] Ember Pearl (BFZ-96L)\nSystème : Arque\nSysteme : Arque\nPropriétaire : Baahcuz\nMAJ : 2026-12-29 19:27",
          "x": 66.5,
-         "y": 38.06,
-         "z": 61.13
+         "y": 38.0625,
+         "z": 61.125
       },
       {
          "pin": "carrier",
-         "text": "[SVBK] Stone Monkey (Q5Q-4VH)\nSysteme : Fan Chau\nPropriétaire : J. P.",
-         "x": 66.28,
-         "y": 18.38,
-         "z": 96.22
+         "text": "[SVBK] Stone Monkey (Q5Q-4VH)\nSystème : Fan Chau\nSysteme : Fan Chau\nPropriétaire : J. P.\nMAJ : 2026-12-27 16:19",
+         "x": 66.28125,
+         "y": 18.375,
+         "z": 96.21875
       },
       {
          "pin": "carrier",
-         "text": "[SVBK] The Carl Sagan (X8N-4HZ)\nSysteme : Chac Cimil\nPropriétaire : Pausanias",
-         "x": 60.88,
-         "y": 34.88,
-         "z": 86.31
+         "text": "[SVBK] The Carl Sagan (X8N-4HZ)\nSystème : Chac Cimil\nSysteme : Chac Cimil\nPropriétaire : Pausanias\nMAJ : 2026-12-21 19:57",
+         "x": 60.875,
+         "y": 34.875,
+         "z": 86.3125
       },
       {
          "pin": "carrier",
@@ -51,17 +51,17 @@
       },
       {
          "pin": "carrier",
-         "text": "[SVBK] Deepsky Ranger (N7K-97F)\nSysteme : Roefoo ZE-H d10-0\nPropriétaire : Baahcause",
+         "text": "[SVBK] Deepsky Ranger (N7K-97F)\nSystème : Roefoo ZE-H d10-0\nSysteme : Roefoo ZE-H d10-0\nPropriétaire : Baahcause\nMAJ : 2026-12-25 09:15",
          "x": 21481.40625,
          "y": -1004.5625,
          "z": 43369.4375
       },
       {
          "pin": "carrier",
-         "text": "[SVBK] Tsunami's Arc (W4Z-72M)\nSysteme : Roefoo ZE-Q d5-0\nPropriétaire : Baahcuse",
-         "x": 21201.25,
-         "y": -923.625,
-         "z": 42967.59375
+         "text": "[SVBK] Tsunami's Arc (W4Z-72M)\nSystème : Zunu BF-R e4-4078\nSysteme : Roefoo ZE-Q d5-0\nPropriétaire : Baahcuse\nMAJ : 2026-12-29 17:22",
+         "x": 7568.40625,
+         "y": 7.78125,
+         "z": 24185.65625
       },
       {
          "pin": "carrier",
@@ -72,7 +72,7 @@
       },
       {
          "pin": "carrier",
-         "text": "[SVBK] Serendipity (V6Q-T8W)\nSystème : LHS 317\nPropriétaire : Canis Pugnax\nMAJ : 2026-12-23",
+         "text": "[SVBK] Serendipity (V6Q-T8W)\nSystème : LHS 317\nPropriétaire : Canis Pugnax\nMAJ : 2026-12-23 20:46",
          "x": 44.65625,
          "y": 27.03125,
          "z": 15.03125
