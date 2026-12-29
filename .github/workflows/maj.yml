@@ -2,7 +2,7 @@ name: Mise à jour des carriers
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 5 * * *"
+    - cron: "17 */3 * * *"
 permissions:
   contents: write
 jobs:
