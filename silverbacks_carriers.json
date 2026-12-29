@@ -69,6 +69,13 @@
          "x": 80.1875,
          "y": -115.9375,
          "z": -120.34375
+      },
+      {
+         "pin": "carrier",
+         "text": "[SVBK] Serendipity (V6Q-T8W)\nSystème : LHS 317\nPropriétaire : Canis Pugnax\nMAJ : 2026-12-23",
+         "x": 44.65625,
+         "y": 27.03125,
+         "z": 15.03125
       }
    ]
 }
