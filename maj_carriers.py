@@ -59,16 +59,45 @@ def appliquer(marqueur, r):
     date = r["updated_at"][:16].replace("T", " ")
     if date <= ancienne:
         return False
-    lignes = [l for l in texte.split("\n") if not l.startswith(("Système :", "MAJ :"))]
+    lignes = [l for l in texte.split("\n") if not not re.match(r"(Système|System|MAJ)\s*:", l)]
     lignes[1:1] = [f"Système : {r['system_name']}"]
     lignes.append(f"MAJ : {date}")
     marqueur.update(text="\n".join(lignes), x=r["system_x"], y=r["system_y"], z=r["system_z"])
     return True
 
 
+def nettoyer(data):
+    """Une seule ligne système par fiche et un seul marqueur par carrier."""
+    avant = json.dumps(data, sort_keys=True)
+    garder, autres = {}, []
+    for m in data["markers"]:
+        lignes, systemes = [], []
+        for ligne in m["text"].split("\n"):
+            s = re.match(r"(?:Système|System)\s*:\s*(.*)", ligne)
+            if s:
+                systemes.append(s.group(1))
+            else:
+                lignes.append(ligne)
+        if systemes:
+            # la ligne "Système" est celle qu'écrit le script, juste après le nom
+            lignes.insert(1, f"Système : {systemes[0]}")
+        m["text"] = "\n".join(lignes)
+        code = re.search(r"\(([A-Z0-9]{3}-[A-Z0-9]{3})\)", m["text"])
+        if not code:
+            autres.append(m)
+            continue
+        date = lambda x: (re.findall(r"MAJ : ([\d :-]+)", x["text"]) or [""])[-1]
+        ancien = garder.get(code.group(1))
+        if ancien is None or date(m) >= date(ancien):
+            garder[code.group(1)] = m
+    data["markers"] = list(garder.values()) + autres
+    return json.dumps(data, sort_keys=True) != avant
+
+
 def main():
     with open(FICHIER, encoding="utf-8") as f:
         data = json.load(f)
+    nettoye = nettoyer(data)
     codes = {}
     for m in data["markers"]:
         trouve = re.search(r"\(([A-Z0-9]{3}-[A-Z0-9]{3})\)", m["text"])
@@ -103,7 +132,7 @@ def main():
             print(f"{code} : rien de plus récent ({r['system_name']}, {r['updated_at'][:16]})")
         time.sleep(2)
 
-    if changes:
+    if changes or nettoye:
         with open(FICHIER, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=3)
     print(f"{changes} mise(s) à jour, {erreurs} erreur(s)")
