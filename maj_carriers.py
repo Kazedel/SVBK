@@ -94,6 +94,17 @@ def nettoyer(data):
     return json.dumps(data, sort_keys=True) != avant
 
 
+def ecrire_anglais(data):
+    """Copie anglaise de la carte, régénérée à chaque exécution."""
+    libelles = {"Système": "System", "Propriétaire": "Owner", "MAJ": "Updated"}
+    copie = json.loads(json.dumps(data))
+    for m in copie["markers"]:
+        m["text"] = re.sub(r"(?m)^(Système|Propriétaire|MAJ)\s*:",
+                           lambda t: libelles[t.group(1)] + ":", m["text"])
+    with open(FICHIER.replace(".json", "_en.json"), "w", encoding="utf-8") as f:
+        json.dump(copie, f, ensure_ascii=False, indent=3)
+
+
 def main():
     with open(FICHIER, encoding="utf-8") as f:
         data = json.load(f)
@@ -135,6 +146,7 @@ def main():
     if changes or nettoye:
         with open(FICHIER, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=3)
+    ecrire_anglais(data)
     print(f"{changes} mise(s) à jour, {erreurs} erreur(s)")
     if codes and erreurs == len(codes):
         raise SystemExit("Aucune requête n'a abouti")
