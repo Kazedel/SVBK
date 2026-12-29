@@ -1,0 +1,74 @@
+{
+   "markers": [
+      {
+         "pin": "carrier",
+         "text": "[SVBK] The Crucible (W9M-7HW)\nSystème : Arexe\nPropriétaire : H4ZZ4RD_UK",
+         "x": 69.38,
+         "y": 38.91,
+         "z": 78.06
+      },
+      {
+         "pin": "carrier",
+         "text": "[SVBK] Ye olde trip (JNB-T4V)\nSystème : Arexe\nPropriétaire : Silver Taffer",
+         "x": 69.38,
+         "y": 38.91,
+         "z": 78.06
+      },
+      {
+         "pin": "carrier",
+         "text": "[SVBK] Ember Pearl (BFZ-96L)\nSystème : Arque\nPropriétaire : Baahcuz",
+         "x": 66.5,
+         "y": 38.06,
+         "z": 61.13
+      },
+      {
+         "pin": "carrier",
+         "text": "[SVBK] Stone Monkey (Q5Q-4VH)\nSystème : Fan Chau\nPropriétaire : J. P.",
+         "x": 66.28,
+         "y": 18.38,
+         "z": 96.22
+      },
+      {
+         "pin": "carrier",
+         "text": "[SVBK] The Carl Sagan (X8N-4HZ)\nSystème : Chac Cimil\nPropriétaire : Pausanias",
+         "x": 60.88,
+         "y": 34.88,
+         "z": 86.31
+      },
+      {
+         "pin": "carrier",
+         "text": "Stella Forge (XHW-84Z)\nSystème : Orrere\nPropriétaire : Mudd",
+         "x": 68.84,
+         "y": 48.75,
+         "z": 76.75
+      },
+      {
+         "pin": "carrier",
+         "text": "Safe Haven (T9B-NHG)\nSystème : Amsitia\nPropriétaire : Darkslinky007",
+         "x": 19.4375,
+         "y": -170.53125,
+         "z": -0.28125
+      },
+      {
+         "pin": "carrier",
+         "text": "[SVBK] Deepsky Ranger (N7K-97F)\nSystème : Roefoo ZE-H d10-0\nPropriétaire : Baahcause",
+         "x": 21481.40625,
+         "y": -1004.5625,
+         "z": 43369.4375
+      },
+      {
+         "pin": "carrier",
+         "text": "[SVBK] Tsunami's Arc (W4Z-72M)\nSystème : Roefoo ZE-Q d5-0\nPropriétaire : Baahcuse",
+         "x": 21201.25,
+         "y": -923.625,
+         "z": 42967.59375
+      },
+      {
+         "pin": "carrier",
+         "text": "Thunderchild (X2Q-4HB)\nSystème : Hyades Sector JR-M b7-1\nPropriétaire : Lambast Mercy",
+         "x": 80.1875,
+         "y": -115.9375,
+         "z": -120.34375
+      }
+   ]
+}
