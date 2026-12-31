@@ -37,13 +37,6 @@
       },
       {
          "pin": "carrier",
-         "text": "Système : Roefoo ZE-H d10-0\nSystème : Roefoo ZE-H d10-0\nMAJ : 2026-12-25 09:15\nMAJ : 2026-12-31 09:25",
-         "x": 21481.40625,
-         "y": -1004.5625,
-         "z": 43369.4375
-      },
-      {
-         "pin": "carrier",
          "text": "Thunderchild (X2Q-4HB)\nSysteme : Hyades Sector JR-M b7-1\nPropriétaire : Lambast Mercy",
          "x": 80.1875,
          "y": -115.9375,
@@ -55,6 +48,13 @@
          "x": 44.65625,
          "y": 27.03125,
          "z": 15.03125
+      },
+      {
+         "pin": "carrier",
+         "text": "MAJ : 2026-12-25 09:15\nSystème : Roefoo ZE-H d10-0\nMAJ : 2026-12-31 09:25",
+         "x": 21481.40625,
+         "y": -1004.5625,
+         "z": 43369.4375
       },
       {
          "pin": "carrier",
